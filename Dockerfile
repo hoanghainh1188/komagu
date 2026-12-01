@@ -5,7 +5,7 @@
 
 # Pinned by digest (multi-arch index) so builds are reproducible; Dependabot's
 # docker ecosystem refreshes the digest.
-FROM python:3.13-alpine@sha256:1e1f6334529d1fb26a2ef619d7cffb30a7c7d7cc1cc7338ebee283a58d1aeaca AS base
+FROM python:3.13-alpine@sha256:9ef1a599f863231c3d91e941389bfdc4a2d6070557243d54df1a4e57015b960e AS base
 
 LABEL org.opencontainers.image.title="Komagu Security-First Modernization Platform"
 LABEL org.opencontainers.image.description="All-in-one zero-install security audit and BOLA verification container"
